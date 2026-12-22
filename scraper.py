@@ -42,7 +42,8 @@ def parse_catalogue(html):
         href = link['href']
         url = urljoin(BASE, href)
         parts = urlsplit(url)
-        if parts.netloc != urlsplit(BASE).netloc or parts.path != '/product_overview':
+        valid_path = parts.path == '/product_overview' or bool(re.fullmatch(r'/product-\d+-[^/]+', parts.path))
+        if parts.netloc != urlsplit(BASE).netloc or not valid_path:
             raise ScrapeError(f'Unexpected product link: url={url!r} href={href!r}')
         product = Product(id=key, name=link.get_text(' ', strip=True), url=url)
         if key in products and products[key].name != product.name:
