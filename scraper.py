@@ -39,9 +39,11 @@ def parse_catalogue(html):
         if not link or len(ids) != 1:
             raise ScrapeError('Product card missing a unique numeric ID or purchase link.')
         key = ids.pop()
-        url = urljoin(BASE, link['href'])
-        if urlsplit(url).netloc != urlsplit(BASE).netloc or urlsplit(url).path != '/product_overview':
-            raise ScrapeError('Unexpected product link; adapter requires review.')
+        href = link['href']
+        url = urljoin(BASE, href)
+        parts = urlsplit(url)
+        if parts.netloc != urlsplit(BASE).netloc or parts.path != '/product_overview':
+            raise ScrapeError(f'Unexpected product link: url={url!r} href={href!r}')
         product = Product(id=key, name=link.get_text(' ', strip=True), url=url)
         if key in products and products[key].name != product.name:
             raise ScrapeError('Conflicting duplicate product cards.')
