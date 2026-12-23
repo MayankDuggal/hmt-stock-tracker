@@ -1891,83 +1891,16 @@
       "removed": false
     }
   },
-  "pending": [
-    {
-      "id": "1263:0:new launch",
-      "type": "new launch",
-      "time": "2026-12-23T17:22:25+05:30",
-      "priority": "highest",
-      "automatic": true,
-      "product": {
-        "id": "1263",
-        "name": "HMT Men's Tareeq Automatic SS Turquoise Blue",
-        "url": "https://www.hmtwatches.in/product-1263-hmt-mens-tareeq-automatic-ss-turquoise-blue",
-        "price": "11599",
-        "status": "unknown",
-        "sku": "Tareeq ADD",
-        "movement": "Automatic",
-        "first_seen": "2026-12-23T17:22:25+05:30",
-        "last_seen": "2026-12-23T17:22:25+05:30",
-        "last_checked": "2026-12-23T17:22:25+05:30",
-        "confirmed": null,
-        "transition": 0,
-        "missing_scans": 0,
-        "removed": false
-      }
-    },
-    {
-      "id": "1262:0:new launch",
-      "type": "new launch",
-      "time": "2026-12-23T17:22:25+05:30",
-      "priority": "highest",
-      "automatic": true,
-      "product": {
-        "id": "1262",
-        "name": "HMT Men's Tareeq Automatic SS Black",
-        "url": "https://www.hmtwatches.in/product-1262-hmt-mens-tareeq-automatic-ss-black",
-        "price": "11599",
-        "status": "unknown",
-        "sku": "Tareeq ADD",
-        "movement": "Automatic",
-        "first_seen": "2026-12-23T17:22:25+05:30",
-        "last_seen": "2026-12-23T17:22:25+05:30",
-        "last_checked": "2026-12-23T17:22:25+05:30",
-        "confirmed": null,
-        "transition": 0,
-        "missing_scans": 0,
-        "removed": false
-      }
-    },
-    {
-      "id": "1264:0:new launch",
-      "type": "new launch",
-      "time": "2026-12-23T17:22:25+05:30",
-      "priority": "highest",
-      "automatic": true,
-      "product": {
-        "id": "1264",
-        "name": "HMT Men's Tareeq Automatic SS White",
-        "url": "https://www.hmtwatches.in/product-1264-hmt-mens-tareeq-automatic-ss-white",
-        "price": "11599",
-        "status": "out_of_stock",
-        "sku": "Tareeq ADD",
-        "movement": "Automatic",
-        "first_seen": "2026-12-23T17:22:25+05:30",
-        "last_seen": "2026-12-23T17:22:25+05:30",
-        "last_checked": "2026-12-23T17:22:25+05:30",
-        "confirmed": "out_of_stock",
-        "transition": 0,
-        "missing_scans": 0,
-        "removed": false
-      }
-    }
-  ],
+  "pending": [],
   "sent": [
     "1259:0:new launch",
     "1258:0:new launch",
     "failure:2026-12-23T11:45:40+05:30",
     "1261:0:new launch",
-    "1260:0:new launch"
+    "1260:0:new launch",
+    "1263:0:new launch",
+    "1262:0:new launch",
+    "1264:0:new launch"
   ],
   "history": [
     {
