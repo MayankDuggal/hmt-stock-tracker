@@ -1811,55 +1811,11 @@
       "removed": false
     }
   },
-  "pending": [
-    {
-      "id": "1259:0:new launch",
-      "type": "new launch",
-      "time": "2026-12-23T11:32:28+05:30",
-      "priority": "highest",
-      "automatic": true,
-      "product": {
-        "id": "1259",
-        "name": "HMT Stellar DASL 06 Screw Blue(2)",
-        "url": "https://www.hmtwatches.in/product-1259-hmt-stellar-dasl-06-screw-blue2",
-        "price": "11299",
-        "status": "out_of_stock",
-        "sku": "DASL 06",
-        "movement": "Automatic",
-        "first_seen": "2026-12-23T11:32:28+05:30",
-        "last_seen": "2026-12-23T11:32:28+05:30",
-        "last_checked": "2026-12-23T11:32:28+05:30",
-        "confirmed": "out_of_stock",
-        "transition": 0,
-        "missing_scans": 0,
-        "removed": false
-      }
-    },
-    {
-      "id": "1258:0:new launch",
-      "type": "new launch",
-      "time": "2026-12-23T11:32:28+05:30",
-      "priority": "highest",
-      "automatic": false,
-      "product": {
-        "id": "1258",
-        "name": "HMT Sangam MGSS 06 Grey",
-        "url": "https://www.hmtwatches.in/product-1258-hmt-sangam-mgss-06-grey",
-        "price": "3299",
-        "status": "out_of_stock",
-        "sku": "MGSS 06",
-        "movement": "Quartz",
-        "first_seen": "2026-12-23T11:32:28+05:30",
-        "last_seen": "2026-12-23T11:32:28+05:30",
-        "last_checked": "2026-12-23T11:32:28+05:30",
-        "confirmed": "out_of_stock",
-        "transition": 0,
-        "missing_scans": 0,
-        "removed": false
-      }
-    }
+  "pending": [],
+  "sent": [
+    "1259:0:new launch",
+    "1258:0:new launch"
   ],
-  "sent": [],
   "history": [
     {
       "id": "1259:0:new launch",
