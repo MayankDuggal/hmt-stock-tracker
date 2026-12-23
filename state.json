@@ -1811,17 +1811,11 @@
       "removed": false
     }
   },
-  "pending": [
-    {
-      "id": "failure:2026-12-23T11:45:40+05:30",
-      "type": "failure",
-      "time": "2026-12-23T11:45:40+05:30",
-      "failures": 3
-    }
-  ],
+  "pending": [],
   "sent": [
     "1259:0:new launch",
-    "1258:0:new launch"
+    "1258:0:new launch",
+    "failure:2026-12-23T11:45:40+05:30"
   ],
   "history": [
     {
