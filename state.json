@@ -1907,31 +1907,7 @@
       "removed": false
     }
   },
-  "pending": [
-    {
-      "id": "992:0:new launch",
-      "type": "new launch",
-      "time": "2026-12-24T14:17:17+05:30",
-      "priority": "standard",
-      "automatic": false,
-      "product": {
-        "id": "992",
-        "name": "HMT Himalaya Quartz Silver IPS",
-        "url": "https://www.hmtwatches.in/product-992-hmt-himalaya-quartz-silver-ips",
-        "price": "2699",
-        "status": "out_of_stock",
-        "sku": "Himalaya",
-        "movement": "Quartz",
-        "first_seen": "2026-12-24T14:17:17+05:30",
-        "last_seen": "2026-12-24T14:17:17+05:30",
-        "last_checked": "2026-12-24T14:17:17+05:30",
-        "confirmed": "out_of_stock",
-        "transition": 0,
-        "missing_scans": 0,
-        "removed": false
-      }
-    }
-  ],
+  "pending": [],
   "sent": [
     "1259:0:new launch",
     "1258:0:new launch",
@@ -1940,7 +1916,8 @@
     "1260:0:new launch",
     "1263:0:new launch",
     "1262:0:new launch",
-    "1264:0:new launch"
+    "1264:0:new launch",
+    "992:0:new launch"
   ],
   "history": [
     {
