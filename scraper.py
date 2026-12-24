@@ -94,6 +94,19 @@ def parse_detail(html, product):
     # products. Only a control in this product's action area is eligible evidence.
     product.status = ('unknown' if purchase and unavailable else
                       'in_stock' if purchase else 'out_of_stock' if unavailable else 'unknown')
+    if product.status == 'unknown':
+        action_btns = [
+            (c.name, c.get_text(' ', strip=True), c.get('onclick'), c.get('href'), c.get('class'))
+            for c in scope.select('.action a, .action button, .action input')
+        ]
+        cart_hits = [
+            (c.name, c.get_text(' ', strip=True), c.get('onclick'), c.get('class'))
+            for c in scope.select('a, button')
+            if re.search(r'cart|buy|stock|notify', c.get_text(' ', strip=True), re.I)
+        ]
+        log.warning('unknown_debug id=%s purchase=%s unavail=%s vote=%r action=%r hits=%r',
+                    product.id, purchase, unavailable, vote_text[:60], action_btns, cart_hits[:5])
+    
     return product
 
 
