@@ -85,10 +85,13 @@ def parse_detail(html, product):
     purchase = False
     for control in scope.select('.action a, .action button'):
         text = control.get_text(' ', strip=True).lower()
-        code = control.get('onclick', '')
-        if ('add to cart' in text or 'buy now' in text) and re.search(
-                rf'\b(?:add_cart|update_product_details_cart)\(\s*[\'"]?{re.escape(product.id)}\b', code):
-            if not control.has_attr('disabled') and control.get('aria-disabled') != 'true' and 'disabled' not in control.get('class', []):
+        code = control.get('onclick') or ''
+        classes = control.get('class', [])
+        matches_legacy = bool(re.search(
+            rf'\b(?:add_cart|update_product_details_cart)\(\s*[\'"]?{re.escape(product.id)}\b', code))
+        matches_current = 'update_cart_product' in classes
+        if ('add to cart' in text or 'buy now' in text) and (matches_legacy or matches_current):
+            if not control.has_attr('disabled') and control.get('aria-disabled') != 'true' and 'disabled' not in classes:
                 purchase = True
     # Global footer quick-view contains an Add To Cart button even for unavailable
     # products. Only a control in this product's action area is eligible evidence.
