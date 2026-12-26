@@ -1907,31 +1907,7 @@
       "removed": false
     }
   },
-  "pending": [
-    {
-      "id": "194:4:restock",
-      "type": "restock",
-      "time": "2026-12-26T08:47:04+05:30",
-      "priority": "highest",
-      "automatic": true,
-      "product": {
-        "id": "194",
-        "name": "HMT Stellar DASL 01 White",
-        "url": "https://www.hmtwatches.in/product-194-hmt-stellar-dasl-01-white",
-        "price": "10999",
-        "status": "in_stock",
-        "sku": "DASL 01",
-        "movement": "Automatic",
-        "first_seen": "2026-12-22T22:20:38+05:30",
-        "last_seen": "2026-12-26T08:47:04+05:30",
-        "last_checked": "2026-12-26T08:47:04+05:30",
-        "confirmed": "in_stock",
-        "transition": 4,
-        "missing_scans": 0,
-        "removed": false
-      }
-    }
-  ],
+  "pending": [],
   "sent": [
     "1259:0:new launch",
     "1258:0:new launch",
@@ -1942,7 +1918,8 @@
     "1262:0:new launch",
     "1264:0:new launch",
     "992:0:new launch",
-    "194:2:restock"
+    "194:2:restock",
+    "194:4:restock"
   ],
   "history": [
     {
