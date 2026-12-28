@@ -1955,31 +1955,7 @@
       "removed": false
     }
   },
-  "pending": [
-    {
-      "id": "1267:4:restock",
-      "type": "restock",
-      "time": "2026-12-28T20:37:38+05:30",
-      "priority": "standard",
-      "automatic": false,
-      "product": {
-        "id": "1267",
-        "name": "HMT Himalaya Quartz  Blue -LS(Brown strap)",
-        "url": "https://www.hmtwatches.in/product-1267-hmt-himalaya-quartz-blue-lsbrown-strap",
-        "price": "2699",
-        "status": "in_stock",
-        "sku": "Himalaya",
-        "movement": "Quartz",
-        "first_seen": "2026-12-28T18:02:37+05:30",
-        "last_seen": "2026-12-28T20:37:38+05:30",
-        "last_checked": "2026-12-28T20:37:38+05:30",
-        "confirmed": "in_stock",
-        "transition": 4,
-        "missing_scans": 0,
-        "removed": false
-      }
-    }
-  ],
+  "pending": [],
   "sent": [
     "1259:0:new launch",
     "1258:0:new launch",
@@ -2020,7 +1996,8 @@
     "1265:5:restock",
     "1265:7:restock",
     "1259:3:restock",
-    "1267:2:restock"
+    "1267:2:restock",
+    "1267:4:restock"
   ],
   "history": [
     {
