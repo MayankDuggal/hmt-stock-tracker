@@ -1939,123 +1939,7 @@
       "removed": false
     }
   },
-  "pending": [
-    {
-      "id": "1264:1:restock",
-      "type": "restock",
-      "time": "2026-12-28T17:47:31+05:30",
-      "priority": "highest",
-      "automatic": true,
-      "product": {
-        "id": "1264",
-        "name": "HMT Men's Tareeq Automatic SS White",
-        "url": "https://www.hmtwatches.in/product-1264-hmt-mens-tareeq-automatic-ss-white",
-        "price": "11599",
-        "status": "in_stock",
-        "sku": "Tareeq ADD",
-        "movement": "Automatic",
-        "first_seen": "2026-12-23T17:22:25+05:30",
-        "last_seen": "2026-12-28T17:47:31+05:30",
-        "last_checked": "2026-12-28T17:47:31+05:30",
-        "confirmed": "in_stock",
-        "transition": 1,
-        "missing_scans": 0,
-        "removed": false
-      }
-    },
-    {
-      "id": "1263:2:restock",
-      "type": "restock",
-      "time": "2026-12-28T17:47:31+05:30",
-      "priority": "highest",
-      "automatic": true,
-      "product": {
-        "id": "1263",
-        "name": "HMT Men's Tareeq Automatic SS Turquoise Blue",
-        "url": "https://www.hmtwatches.in/product-1263-hmt-mens-tareeq-automatic-ss-turquoise-blue",
-        "price": "11599",
-        "status": "in_stock",
-        "sku": "Tareeq ADD",
-        "movement": "Automatic",
-        "first_seen": "2026-12-23T17:22:25+05:30",
-        "last_seen": "2026-12-28T17:47:31+05:30",
-        "last_checked": "2026-12-28T17:47:31+05:30",
-        "confirmed": "in_stock",
-        "transition": 2,
-        "missing_scans": 0,
-        "removed": false
-      }
-    },
-    {
-      "id": "1262:2:restock",
-      "type": "restock",
-      "time": "2026-12-28T17:47:31+05:30",
-      "priority": "highest",
-      "automatic": true,
-      "product": {
-        "id": "1262",
-        "name": "HMT Men's Tareeq Automatic SS Black",
-        "url": "https://www.hmtwatches.in/product-1262-hmt-mens-tareeq-automatic-ss-black",
-        "price": "11599",
-        "status": "in_stock",
-        "sku": "Tareeq ADD",
-        "movement": "Automatic",
-        "first_seen": "2026-12-23T17:22:25+05:30",
-        "last_seen": "2026-12-28T17:47:31+05:30",
-        "last_checked": "2026-12-28T17:47:31+05:30",
-        "confirmed": "in_stock",
-        "transition": 2,
-        "missing_scans": 0,
-        "removed": false
-      }
-    },
-    {
-      "id": "1259:1:restock",
-      "type": "restock",
-      "time": "2026-12-28T17:47:31+05:30",
-      "priority": "highest",
-      "automatic": true,
-      "product": {
-        "id": "1259",
-        "name": "HMT Stellar DASL 06 Screw Blue(2)",
-        "url": "https://www.hmtwatches.in/product-1259-hmt-stellar-dasl-06-screw-blue2",
-        "price": "11299",
-        "status": "in_stock",
-        "sku": "DASL 06",
-        "movement": "Automatic",
-        "first_seen": "2026-12-23T11:32:28+05:30",
-        "last_seen": "2026-12-28T17:47:31+05:30",
-        "last_checked": "2026-12-28T17:47:31+05:30",
-        "confirmed": "in_stock",
-        "transition": 1,
-        "missing_scans": 0,
-        "removed": false
-      }
-    },
-    {
-      "id": "1257:1:restock",
-      "type": "restock",
-      "time": "2026-12-28T17:47:31+05:30",
-      "priority": "highest",
-      "automatic": true,
-      "product": {
-        "id": "1257",
-        "name": "HMT Kedar Premium GP Silver(1)",
-        "url": "https://www.hmtwatches.in/product-1257-hmt-kedar-premium-gp-silver1",
-        "price": "9299",
-        "status": "in_stock",
-        "sku": "Kedar Premium GP",
-        "movement": "Automatic",
-        "first_seen": "2026-12-22T22:20:38+05:30",
-        "last_seen": "2026-12-28T17:47:31+05:30",
-        "last_checked": "2026-12-28T17:47:31+05:30",
-        "confirmed": "in_stock",
-        "transition": 1,
-        "missing_scans": 0,
-        "removed": false
-      }
-    }
-  ],
+  "pending": [],
   "sent": [
     "1259:0:new launch",
     "1258:0:new launch",
@@ -2082,7 +1966,12 @@
     "405:1:restock",
     "194:6:restock",
     "523:2:restock",
-    "522:2:restock"
+    "522:2:restock",
+    "1264:1:restock",
+    "1263:2:restock",
+    "1262:2:restock",
+    "1259:1:restock",
+    "1257:1:restock"
   ],
   "history": [
     {
