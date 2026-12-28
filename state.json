@@ -1955,31 +1955,7 @@
       "removed": false
     }
   },
-  "pending": [
-    {
-      "id": "1261:3:restock",
-      "type": "restock",
-      "time": "2026-12-28T18:12:25+05:30",
-      "priority": "highest",
-      "automatic": true,
-      "product": {
-        "id": "1261",
-        "name": "HMT Stellar DASL 06 P Blue(2)",
-        "url": "https://www.hmtwatches.in/product-1261-hmt-stellar-dasl-06-p-blue2",
-        "price": "11299",
-        "status": "in_stock",
-        "sku": "DASL 06",
-        "movement": "Automatic",
-        "first_seen": "2026-12-23T11:52:18+05:30",
-        "last_seen": "2026-12-28T18:12:25+05:30",
-        "last_checked": "2026-12-28T18:12:25+05:30",
-        "confirmed": "in_stock",
-        "transition": 3,
-        "missing_scans": 0,
-        "removed": false
-      }
-    }
-  ],
+  "pending": [],
   "sent": [
     "1259:0:new launch",
     "1258:0:new launch",
@@ -2012,7 +1988,8 @@
     "1262:2:restock",
     "1259:1:restock",
     "1257:1:restock",
-    "1267:0:new launch — available"
+    "1267:0:new launch — available",
+    "1261:3:restock"
   ],
   "history": [
     {
