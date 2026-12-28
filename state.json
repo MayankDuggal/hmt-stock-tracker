@@ -1955,31 +1955,7 @@
       "removed": false
     }
   },
-  "pending": [
-    {
-      "id": "1265:3:restock",
-      "type": "restock",
-      "time": "2026-12-28T19:02:36+05:30",
-      "priority": "standard",
-      "automatic": false,
-      "product": {
-        "id": "1265",
-        "name": "HMT Himalaya Quartz Green-LS",
-        "url": "https://www.hmtwatches.in/product-1265-hmt-himalaya-quartz-green-ls",
-        "price": "2699",
-        "status": "in_stock",
-        "sku": "Himalaya",
-        "movement": "Quartz",
-        "first_seen": "2026-12-28T17:07:09+05:30",
-        "last_seen": "2026-12-28T19:02:36+05:30",
-        "last_checked": "2026-12-28T19:02:36+05:30",
-        "confirmed": "in_stock",
-        "transition": 3,
-        "missing_scans": 0,
-        "removed": false
-      }
-    }
-  ],
+  "pending": [],
   "sent": [
     "1259:0:new launch",
     "1258:0:new launch",
@@ -2015,7 +1991,8 @@
     "1267:0:new launch — available",
     "1261:3:restock",
     "1266:3:restock",
-    "1266:5:restock"
+    "1266:5:restock",
+    "1265:3:restock"
   ],
   "history": [
     {
