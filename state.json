@@ -2019,54 +2019,7 @@
       "removed": false
     }
   },
-  "pending": [
-    {
-      "id": "1050:1:restock",
-      "type": "restock",
-      "time": "2026-12-29T11:27:31+05:30",
-      "priority": "standard",
-      "automatic": false,
-      "product": {
-        "id": "1050",
-        "name": "HMT Himalaya Quartz Green IPS",
-        "url": "https://www.hmtwatches.in/product-1050-hmt-himalaya-quartz-green-ips",
-        "price": "2699",
-        "status": "in_stock",
-        "sku": "Himalaya",
-        "movement": "Quartz",
-        "first_seen": "2026-12-22T22:20:38+05:30",
-        "last_seen": "2026-12-29T11:27:31+05:30",
-        "last_checked": "2026-12-29T11:27:31+05:30",
-        "confirmed": "in_stock",
-        "transition": 1,
-        "missing_scans": 0,
-        "removed": false
-      }
-    },
-    {
-      "id": "1049:1:restock",
-      "type": "restock",
-      "time": "2026-12-29T11:27:31+05:30",
-      "priority": "standard",
-      "automatic": false,
-      "product": {
-        "id": "1049",
-        "name": "HMT Himalaya Quartz Blue IPS",
-        "url": "https://www.hmtwatches.in/product-1049-hmt-himalaya-quartz-blue-ips",
-        "price": "2699",
-        "status": "in_stock",
-        "sku": "Himalaya",
-        "movement": "Quartz",
-        "first_seen": "2026-12-22T22:20:38+05:30",
-        "last_seen": "2026-12-29T11:27:31+05:30",
-        "last_checked": "2026-12-29T11:27:31+05:30",
-        "confirmed": "in_stock",
-        "transition": 1,
-        "missing_scans": 0,
-        "removed": false
-      }
-    }
-  ],
+  "pending": [],
   "sent": [
     "1259:0:new launch",
     "1258:0:new launch",
@@ -2125,7 +2078,9 @@
     "1153:1:restock",
     "1108:1:restock",
     "1104:1:restock",
-    "1098:1:restock"
+    "1098:1:restock",
+    "1050:1:restock",
+    "1049:1:restock"
   ],
   "history": [
     {
