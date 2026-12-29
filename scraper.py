@@ -156,9 +156,16 @@ class Scraper:
         self.robots.parse(robots.text.splitlines())
         landing = self.request('GET', self.config['catalogue_url'])
         soup = BeautifulSoup(landing.text, 'html.parser')
-        if not soup.select_one('#load_more_count') or '/filter_products' not in landing.text:
+        has_load_more = bool(soup.select_one('#load_more_count'))
+        has_filter = '/filter_products' in landing.text
+        if not has_load_more or not has_filter:
+            title = soup.title.get_text(' ', strip=True) if soup.title else None
+            snippet = ' '.join(soup.get_text(' ', strip=True).split())[:180]
+            log.warning(
+                'loader_debug url=%r has_load_more=%s has_filter=%s len=%s title=%r text=%r',
+                self.config['catalogue_url'], has_load_more, has_filter, len(landing.text), title, snippet,
+            )
             raise ScrapeError('Men\'s catalogue loader changed; adapter requires review.')
-        token = soup.select_one('meta[name="csrf-token"]')
         csrf = token.get('content') if token else None
         if not csrf:
             match = re.search(r'[\'"]_token[\'"]\s*:\s*[\'"]([^\'"]+)', landing.text)
