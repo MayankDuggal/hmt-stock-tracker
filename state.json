@@ -1987,54 +1987,7 @@
       "removed": false
     }
   },
-  "pending": [
-    {
-      "id": "1269:0:new launch",
-      "type": "new launch",
-      "time": "2026-12-29T11:02:32+05:30",
-      "priority": "highest",
-      "automatic": false,
-      "product": {
-        "id": "1269",
-        "name": "HMT Kohinoor Quartz B1 Light Blue Sunray (LBS Strap)",
-        "url": "https://www.hmtwatches.in/product-1269-hmt-kohinoor-quartz-b1-light-blue-sunray-lbs-strap",
-        "price": "2799",
-        "status": "out_of_stock",
-        "sku": "Kohinoor Quartz",
-        "movement": "Quartz",
-        "first_seen": "2026-12-29T11:02:32+05:30",
-        "last_seen": "2026-12-29T11:02:32+05:30",
-        "last_checked": "2026-12-29T11:02:32+05:30",
-        "confirmed": "out_of_stock",
-        "transition": 0,
-        "missing_scans": 0,
-        "removed": false
-      }
-    },
-    {
-      "id": "1268:0:new launch",
-      "type": "new launch",
-      "time": "2026-12-29T11:02:32+05:30",
-      "priority": "highest",
-      "automatic": false,
-      "product": {
-        "id": "1268",
-        "name": "HMT Kohinoor Quartz B1 Maroon Black Strap",
-        "url": "https://www.hmtwatches.in/product-1268-hmt-kohinoor-quartz-b1-maroon-black-strap",
-        "price": "2799",
-        "status": "out_of_stock",
-        "sku": "Kohinoor Quartz",
-        "movement": "Quartz",
-        "first_seen": "2026-12-29T11:02:32+05:30",
-        "last_seen": "2026-12-29T11:02:32+05:30",
-        "last_checked": "2026-12-29T11:02:32+05:30",
-        "confirmed": "out_of_stock",
-        "transition": 0,
-        "missing_scans": 0,
-        "removed": false
-      }
-    }
-  ],
+  "pending": [],
   "sent": [
     "1259:0:new launch",
     "1258:0:new launch",
@@ -2082,7 +2035,9 @@
     "1264:3:restock",
     "1135:4:restock",
     "1135:6:restock",
-    "1135:8:restock"
+    "1135:8:restock",
+    "1269:0:new launch",
+    "1268:0:new launch"
   ],
   "history": [
     {
