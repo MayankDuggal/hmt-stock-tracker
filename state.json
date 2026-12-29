@@ -2083,31 +2083,7 @@
       "removed": false
     }
   },
-  "pending": [
-    {
-      "id": "408:3:restock",
-      "type": "restock",
-      "time": "2026-12-30T01:33:15+05:30",
-      "priority": "highest",
-      "automatic": true,
-      "product": {
-        "id": "408",
-        "name": "HMT Stellar DASL 06 Screw White",
-        "url": "https://www.hmtwatches.in/product-408-hmt-stellar-dasl-06-screw-white",
-        "price": "11299",
-        "status": "in_stock",
-        "sku": "DASL 06",
-        "movement": "Automatic",
-        "first_seen": "2026-12-22T22:20:38+05:30",
-        "last_seen": "2026-12-30T01:33:15+05:30",
-        "last_checked": "2026-12-30T01:33:15+05:30",
-        "confirmed": "in_stock",
-        "transition": 3,
-        "missing_scans": 0,
-        "removed": false
-      }
-    }
-  ],
+  "pending": [],
   "sent": [
     "1259:0:new launch",
     "1258:0:new launch",
@@ -2186,7 +2162,8 @@
     "1272:0:new launch",
     "1050:3:restock",
     "1050:5:restock",
-    "1244:3:restock"
+    "1244:3:restock",
+    "408:3:restock"
   ],
   "history": [
     {
