@@ -2019,14 +2019,7 @@
       "removed": false
     }
   },
-  "pending": [
-    {
-      "id": "failure:2026-12-29T11:40:33+05:30",
-      "type": "failure",
-      "time": "2026-12-29T11:40:33+05:30",
-      "failures": 3
-    }
-  ],
+  "pending": [],
   "sent": [
     "1259:0:new launch",
     "1258:0:new launch",
@@ -2087,7 +2080,8 @@
     "1104:1:restock",
     "1098:1:restock",
     "1050:1:restock",
-    "1049:1:restock"
+    "1049:1:restock",
+    "failure:2026-12-29T11:40:33+05:30"
   ],
   "history": [
     {
