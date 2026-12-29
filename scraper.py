@@ -155,6 +155,14 @@ class Scraper:
         self.robots = RobotFileParser()
         self.robots.parse(robots.text.splitlines())
         landing = self.request('GET', self.config['catalogue_url'])
+        if 'hmt_ok=' in landing.text and 'location.reload()' in landing.text:
+            match = re.search(r'document\.cookie\s*=\s*["\'](hmt_ok)=([^;"\']+)', landing.text)
+            if match and hasattr(self.session, 'cookies'):
+                self.session.cookies.set(
+                    match.group(1), match.group(2),
+                    domain=urlsplit(BASE).hostname, path='/',
+                )
+                landing = self.request('GET', self.config['catalogue_url'])
         soup = BeautifulSoup(landing.text, 'html.parser')
         has_load_more = bool(soup.select_one('#load_more_count'))
         has_filter = '/filter_products' in landing.text
