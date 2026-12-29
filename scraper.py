@@ -166,6 +166,8 @@ class Scraper:
                 self.config['catalogue_url'], has_load_more, has_filter, len(landing.text), title, snippet,
             )
             raise ScrapeError('Men\'s catalogue loader changed; adapter requires review.')
+        token = soup.select_one('meta[name="csrf-token"]')
+        csrf = token.get('content') if token else None
         csrf = token.get('content') if token else None
         if not csrf:
             match = re.search(r'[\'"]_token[\'"]\s*:\s*[\'"]([^\'"]+)', landing.text)
