@@ -2019,123 +2019,7 @@
       "removed": false
     }
   },
-  "pending": [
-    {
-      "id": "1270:1:restock",
-      "type": "restock",
-      "time": "2026-12-29T11:17:49+05:30",
-      "priority": "highest",
-      "automatic": false,
-      "product": {
-        "id": "1270",
-        "name": "HMT Kohinoor Quartz B1 Yellow (LBS Strap)",
-        "url": "https://www.hmtwatches.in/product-1270-hmt-kohinoor-quartz-b1-yellow-lbs-strap",
-        "price": "2799",
-        "status": "in_stock",
-        "sku": "Kohinoor Quartz",
-        "movement": "Quartz",
-        "first_seen": "2026-12-29T11:12:42+05:30",
-        "last_seen": "2026-12-29T11:17:49+05:30",
-        "last_checked": "2026-12-29T11:17:49+05:30",
-        "confirmed": "in_stock",
-        "transition": 1,
-        "missing_scans": 0,
-        "removed": false
-      }
-    },
-    {
-      "id": "1153:1:restock",
-      "type": "restock",
-      "time": "2026-12-29T11:17:49+05:30",
-      "priority": "highest",
-      "automatic": false,
-      "product": {
-        "id": "1153",
-        "name": "HMT Kohinoor Quartz B1 Black",
-        "url": "https://www.hmtwatches.in/product-1153-hmt-kohinoor-quartz-b1-black",
-        "price": "2899",
-        "status": "in_stock",
-        "sku": "Kohinoor Quartz",
-        "movement": "Quartz",
-        "first_seen": "2026-12-22T22:20:38+05:30",
-        "last_seen": "2026-12-29T11:17:49+05:30",
-        "last_checked": "2026-12-29T11:17:49+05:30",
-        "confirmed": "in_stock",
-        "transition": 1,
-        "missing_scans": 0,
-        "removed": false
-      }
-    },
-    {
-      "id": "1108:1:restock",
-      "type": "restock",
-      "time": "2026-12-29T11:17:49+05:30",
-      "priority": "highest",
-      "automatic": false,
-      "product": {
-        "id": "1108",
-        "name": "HMT Kohinoor Quartz B1 Light Blue Sunray",
-        "url": "https://www.hmtwatches.in/product-1108-hmt-kohinoor-quartz-b1-light-blue-sunray",
-        "price": "2899",
-        "status": "in_stock",
-        "sku": "Kohinoor Quartz",
-        "movement": "Quartz",
-        "first_seen": "2026-12-22T22:20:38+05:30",
-        "last_seen": "2026-12-29T11:17:49+05:30",
-        "last_checked": "2026-12-29T11:17:49+05:30",
-        "confirmed": "in_stock",
-        "transition": 1,
-        "missing_scans": 0,
-        "removed": false
-      }
-    },
-    {
-      "id": "1104:1:restock",
-      "type": "restock",
-      "time": "2026-12-29T11:17:49+05:30",
-      "priority": "highest",
-      "automatic": false,
-      "product": {
-        "id": "1104",
-        "name": "HMT Kohinoor Quartz B1 Yellow",
-        "url": "https://www.hmtwatches.in/product-1104-hmt-kohinoor-quartz-b1-yellow",
-        "price": "2899",
-        "status": "in_stock",
-        "sku": "Kohinoor Quartz",
-        "movement": "Quartz",
-        "first_seen": "2026-12-22T22:20:38+05:30",
-        "last_seen": "2026-12-29T11:17:49+05:30",
-        "last_checked": "2026-12-29T11:17:49+05:30",
-        "confirmed": "in_stock",
-        "transition": 1,
-        "missing_scans": 0,
-        "removed": false
-      }
-    },
-    {
-      "id": "1098:1:restock",
-      "type": "restock",
-      "time": "2026-12-29T11:17:49+05:30",
-      "priority": "highest",
-      "automatic": false,
-      "product": {
-        "id": "1098",
-        "name": "HMT Kohinoor Quartz B1 Maroon",
-        "url": "https://www.hmtwatches.in/product-1098-hmt-kohinoor-quartz-b1-maroon",
-        "price": "2899",
-        "status": "in_stock",
-        "sku": "Kohinoor Quartz",
-        "movement": "Quartz",
-        "first_seen": "2026-12-22T22:20:38+05:30",
-        "last_seen": "2026-12-29T11:17:49+05:30",
-        "last_checked": "2026-12-29T11:17:49+05:30",
-        "confirmed": "in_stock",
-        "transition": 1,
-        "missing_scans": 0,
-        "removed": false
-      }
-    }
-  ],
+  "pending": [],
   "sent": [
     "1259:0:new launch",
     "1258:0:new launch",
@@ -2189,7 +2073,12 @@
     "1269:1:restock",
     "1268:1:restock",
     "1271:0:new launch",
-    "1270:0:new launch"
+    "1270:0:new launch",
+    "1270:1:restock",
+    "1153:1:restock",
+    "1108:1:restock",
+    "1104:1:restock",
+    "1098:1:restock"
   ],
   "history": [
     {
