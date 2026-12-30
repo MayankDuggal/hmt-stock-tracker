@@ -2115,54 +2115,7 @@
       "removed": false
     }
   },
-  "pending": [
-    {
-      "id": "1273:4:restock",
-      "type": "restock",
-      "time": "2026-12-30T16:12:37+05:30",
-      "priority": "highest",
-      "automatic": true,
-      "product": {
-        "id": "1273",
-        "name": "HMT Kedar Premium GP Black",
-        "url": "https://www.hmtwatches.in/product-1273-hmt-kedar-premium-gp-black",
-        "price": "9299",
-        "status": "in_stock",
-        "sku": "Kedar Premium GP",
-        "movement": "Automatic",
-        "first_seen": "2026-12-29T18:08:53+05:30",
-        "last_seen": "2026-12-30T16:12:37+05:30",
-        "last_checked": "2026-12-30T16:12:37+05:30",
-        "confirmed": "in_stock",
-        "transition": 4,
-        "missing_scans": 0,
-        "removed": false
-      }
-    },
-    {
-      "id": "1049:5:restock",
-      "type": "restock",
-      "time": "2026-12-30T16:12:37+05:30",
-      "priority": "standard",
-      "automatic": false,
-      "product": {
-        "id": "1049",
-        "name": "HMT Himalaya Quartz Blue IPS",
-        "url": "https://www.hmtwatches.in/product-1049-hmt-himalaya-quartz-blue-ips",
-        "price": "2699",
-        "status": "in_stock",
-        "sku": "Himalaya",
-        "movement": "Quartz",
-        "first_seen": "2026-12-22T22:20:38+05:30",
-        "last_seen": "2026-12-30T16:12:37+05:30",
-        "last_checked": "2026-12-30T16:12:37+05:30",
-        "confirmed": "in_stock",
-        "transition": 5,
-        "missing_scans": 0,
-        "removed": false
-      }
-    }
-  ],
+  "pending": [],
   "sent": [
     "1259:0:new launch",
     "1258:0:new launch",
@@ -2264,7 +2217,9 @@
     "1166:3:restock",
     "1261:7:restock",
     "1267:10:restock",
-    "1050:9:restock"
+    "1050:9:restock",
+    "1273:4:restock",
+    "1049:5:restock"
   ],
   "history": [
     {
