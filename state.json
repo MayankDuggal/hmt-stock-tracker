@@ -2115,31 +2115,7 @@
       "removed": false
     }
   },
-  "pending": [
-    {
-      "id": "1244:5:restock",
-      "type": "restock",
-      "time": "2026-12-30T16:47:32+05:30",
-      "priority": "highest",
-      "automatic": false,
-      "product": {
-        "id": "1244",
-        "name": "HMT Kannadiga Gents JGSS 01",
-        "url": "https://www.hmtwatches.in/product-1244-hmt-kannadiga-gents-jgss-01",
-        "price": "3599",
-        "status": "in_stock",
-        "sku": "JGSS 01 KANNADIGA",
-        "movement": "Quartz",
-        "first_seen": "2026-12-22T22:20:38+05:30",
-        "last_seen": "2026-12-30T16:47:32+05:30",
-        "last_checked": "2026-12-30T16:47:32+05:30",
-        "confirmed": "in_stock",
-        "transition": 5,
-        "missing_scans": 0,
-        "removed": false
-      }
-    }
-  ],
+  "pending": [],
   "sent": [
     "1259:0:new launch",
     "1258:0:new launch",
@@ -2243,7 +2219,8 @@
     "1267:10:restock",
     "1050:9:restock",
     "1273:4:restock",
-    "1049:5:restock"
+    "1049:5:restock",
+    "1244:5:restock"
   ],
   "history": [
     {
