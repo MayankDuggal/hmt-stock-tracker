@@ -2115,54 +2115,7 @@
       "removed": false
     }
   },
-  "pending": [
-    {
-      "id": "1261:7:restock",
-      "type": "restock",
-      "time": "2026-12-30T15:52:40+05:30",
-      "priority": "highest",
-      "automatic": true,
-      "product": {
-        "id": "1261",
-        "name": "HMT Stellar DASL 06 P Blue(2)",
-        "url": "https://www.hmtwatches.in/product-1261-hmt-stellar-dasl-06-p-blue2",
-        "price": "11299",
-        "status": "in_stock",
-        "sku": "DASL 06",
-        "movement": "Automatic",
-        "first_seen": "2026-12-23T11:52:18+05:30",
-        "last_seen": "2026-12-30T15:52:40+05:30",
-        "last_checked": "2026-12-30T15:52:40+05:30",
-        "confirmed": "in_stock",
-        "transition": 7,
-        "missing_scans": 0,
-        "removed": false
-      }
-    },
-    {
-      "id": "1267:10:restock",
-      "type": "restock",
-      "time": "2026-12-30T15:52:40+05:30",
-      "priority": "standard",
-      "automatic": false,
-      "product": {
-        "id": "1267",
-        "name": "HMT Himalaya Quartz  Blue -LS(Brown strap)",
-        "url": "https://www.hmtwatches.in/product-1267-hmt-himalaya-quartz-blue-lsbrown-strap",
-        "price": "2699",
-        "status": "in_stock",
-        "sku": "Himalaya",
-        "movement": "Quartz",
-        "first_seen": "2026-12-28T18:02:37+05:30",
-        "last_seen": "2026-12-30T15:52:40+05:30",
-        "last_checked": "2026-12-30T15:52:40+05:30",
-        "confirmed": "in_stock",
-        "transition": 10,
-        "missing_scans": 0,
-        "removed": false
-      }
-    }
-  ],
+  "pending": [],
   "sent": [
     "1259:0:new launch",
     "1258:0:new launch",
@@ -2261,7 +2214,9 @@
     "1050:7:restock",
     "1049:3:restock",
     "908:3:restock",
-    "1166:3:restock"
+    "1166:3:restock",
+    "1261:7:restock",
+    "1267:10:restock"
   ],
   "history": [
     {
