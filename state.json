@@ -2115,31 +2115,7 @@
       "removed": false
     }
   },
-  "pending": [
-    {
-      "id": "908:3:restock",
-      "type": "restock",
-      "time": "2026-12-30T15:32:50+05:30",
-      "priority": "highest",
-      "automatic": true,
-      "product": {
-        "id": "908",
-        "name": "HMT Kedar Premium GP White(2)",
-        "url": "https://www.hmtwatches.in/product-908-hmt-kedar-premium-gp-white2",
-        "price": "9299",
-        "status": "in_stock",
-        "sku": "Kedar Premium GP",
-        "movement": "Automatic",
-        "first_seen": "2026-12-22T22:20:38+05:30",
-        "last_seen": "2026-12-30T15:32:50+05:30",
-        "last_checked": "2026-12-30T15:32:50+05:30",
-        "confirmed": "in_stock",
-        "transition": 3,
-        "missing_scans": 0,
-        "removed": false
-      }
-    }
-  ],
+  "pending": [],
   "sent": [
     "1259:0:new launch",
     "1258:0:new launch",
@@ -2236,7 +2212,8 @@
     "1265:9:restock",
     "1166:1:restock",
     "1050:7:restock",
-    "1049:3:restock"
+    "1049:3:restock",
+    "908:3:restock"
   ],
   "history": [
     {
