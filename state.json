@@ -2115,31 +2115,7 @@
       "removed": false
     }
   },
-  "pending": [
-    {
-      "id": "1166:3:restock",
-      "type": "restock",
-      "time": "2026-12-30T15:47:32+05:30",
-      "priority": "standard",
-      "automatic": false,
-      "product": {
-        "id": "1166",
-        "name": "HMT Vijay Lum Quartz Yellow",
-        "url": "https://www.hmtwatches.in/product-1166-hmt-vijay-lum-quartz-yellow",
-        "price": "3099",
-        "status": "in_stock",
-        "sku": "Vijay Lum Quartz",
-        "movement": "Quartz",
-        "first_seen": "2026-12-22T22:20:38+05:30",
-        "last_seen": "2026-12-30T15:47:32+05:30",
-        "last_checked": "2026-12-30T15:47:32+05:30",
-        "confirmed": "in_stock",
-        "transition": 3,
-        "missing_scans": 0,
-        "removed": false
-      }
-    }
-  ],
+  "pending": [],
   "sent": [
     "1259:0:new launch",
     "1258:0:new launch",
@@ -2237,7 +2213,8 @@
     "1166:1:restock",
     "1050:7:restock",
     "1049:3:restock",
-    "908:3:restock"
+    "908:3:restock",
+    "1166:3:restock"
   ],
   "history": [
     {
