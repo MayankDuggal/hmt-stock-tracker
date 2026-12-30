@@ -2115,169 +2115,7 @@
       "removed": false
     }
   },
-  "pending": [
-    {
-      "id": "1273:2:restock",
-      "type": "restock",
-      "time": "2026-12-30T15:27:40+05:30",
-      "priority": "highest",
-      "automatic": true,
-      "product": {
-        "id": "1273",
-        "name": "HMT Kedar Premium GP Black",
-        "url": "https://www.hmtwatches.in/product-1273-hmt-kedar-premium-gp-black",
-        "price": "9299",
-        "status": "in_stock",
-        "sku": "Kedar Premium GP",
-        "movement": "Automatic",
-        "first_seen": "2026-12-29T18:08:53+05:30",
-        "last_seen": "2026-12-30T15:27:40+05:30",
-        "last_checked": "2026-12-30T15:27:40+05:30",
-        "confirmed": "in_stock",
-        "transition": 2,
-        "missing_scans": 0,
-        "removed": false
-      }
-    },
-    {
-      "id": "1267:8:restock",
-      "type": "restock",
-      "time": "2026-12-30T15:27:40+05:30",
-      "priority": "standard",
-      "automatic": false,
-      "product": {
-        "id": "1267",
-        "name": "HMT Himalaya Quartz  Blue -LS(Brown strap)",
-        "url": "https://www.hmtwatches.in/product-1267-hmt-himalaya-quartz-blue-lsbrown-strap",
-        "price": "2699",
-        "status": "in_stock",
-        "sku": "Himalaya",
-        "movement": "Quartz",
-        "first_seen": "2026-12-28T18:02:37+05:30",
-        "last_seen": "2026-12-30T15:27:40+05:30",
-        "last_checked": "2026-12-30T15:27:40+05:30",
-        "confirmed": "in_stock",
-        "transition": 8,
-        "missing_scans": 0,
-        "removed": false
-      }
-    },
-    {
-      "id": "1266:7:restock",
-      "type": "restock",
-      "time": "2026-12-30T15:27:40+05:30",
-      "priority": "standard",
-      "automatic": false,
-      "product": {
-        "id": "1266",
-        "name": "HMT Himalaya Quartz Blue-LS(Black Strap)",
-        "url": "https://www.hmtwatches.in/product-1266-hmt-himalaya-quartz-blue-lsblack-strap",
-        "price": "2699",
-        "status": "in_stock",
-        "sku": "Himalaya",
-        "movement": "Quartz",
-        "first_seen": "2026-12-28T16:52:10+05:30",
-        "last_seen": "2026-12-30T15:27:40+05:30",
-        "last_checked": "2026-12-30T15:27:40+05:30",
-        "confirmed": "in_stock",
-        "transition": 7,
-        "missing_scans": 0,
-        "removed": false
-      }
-    },
-    {
-      "id": "1265:9:restock",
-      "type": "restock",
-      "time": "2026-12-30T15:27:40+05:30",
-      "priority": "standard",
-      "automatic": false,
-      "product": {
-        "id": "1265",
-        "name": "HMT Himalaya Quartz Green-LS",
-        "url": "https://www.hmtwatches.in/product-1265-hmt-himalaya-quartz-green-ls",
-        "price": "2699",
-        "status": "in_stock",
-        "sku": "Himalaya",
-        "movement": "Quartz",
-        "first_seen": "2026-12-28T17:07:09+05:30",
-        "last_seen": "2026-12-30T15:27:40+05:30",
-        "last_checked": "2026-12-30T15:27:40+05:30",
-        "confirmed": "in_stock",
-        "transition": 9,
-        "missing_scans": 0,
-        "removed": false
-      }
-    },
-    {
-      "id": "1166:1:restock",
-      "type": "restock",
-      "time": "2026-12-30T15:27:40+05:30",
-      "priority": "standard",
-      "automatic": false,
-      "product": {
-        "id": "1166",
-        "name": "HMT Vijay Lum Quartz Yellow",
-        "url": "https://www.hmtwatches.in/product-1166-hmt-vijay-lum-quartz-yellow",
-        "price": "3099",
-        "status": "in_stock",
-        "sku": "Vijay Lum Quartz",
-        "movement": "Quartz",
-        "first_seen": "2026-12-22T22:20:38+05:30",
-        "last_seen": "2026-12-30T15:27:40+05:30",
-        "last_checked": "2026-12-30T15:27:40+05:30",
-        "confirmed": "in_stock",
-        "transition": 1,
-        "missing_scans": 0,
-        "removed": false
-      }
-    },
-    {
-      "id": "1050:7:restock",
-      "type": "restock",
-      "time": "2026-12-30T15:27:40+05:30",
-      "priority": "standard",
-      "automatic": false,
-      "product": {
-        "id": "1050",
-        "name": "HMT Himalaya Quartz Green IPS",
-        "url": "https://www.hmtwatches.in/product-1050-hmt-himalaya-quartz-green-ips",
-        "price": "2699",
-        "status": "in_stock",
-        "sku": "Himalaya",
-        "movement": "Quartz",
-        "first_seen": "2026-12-22T22:20:38+05:30",
-        "last_seen": "2026-12-30T15:27:40+05:30",
-        "last_checked": "2026-12-30T15:27:40+05:30",
-        "confirmed": "in_stock",
-        "transition": 7,
-        "missing_scans": 0,
-        "removed": false
-      }
-    },
-    {
-      "id": "1049:3:restock",
-      "type": "restock",
-      "time": "2026-12-30T15:27:40+05:30",
-      "priority": "standard",
-      "automatic": false,
-      "product": {
-        "id": "1049",
-        "name": "HMT Himalaya Quartz Blue IPS",
-        "url": "https://www.hmtwatches.in/product-1049-hmt-himalaya-quartz-blue-ips",
-        "price": "2699",
-        "status": "in_stock",
-        "sku": "Himalaya",
-        "movement": "Quartz",
-        "first_seen": "2026-12-22T22:20:38+05:30",
-        "last_seen": "2026-12-30T15:27:40+05:30",
-        "last_checked": "2026-12-30T15:27:40+05:30",
-        "confirmed": "in_stock",
-        "transition": 3,
-        "missing_scans": 0,
-        "removed": false
-      }
-    }
-  ],
+  "pending": [],
   "sent": [
     "1259:0:new launch",
     "1258:0:new launch",
@@ -2367,7 +2205,14 @@
     "1259:5:restock",
     "521:1:restock",
     "1135:10:restock",
-    "1108:3:restock"
+    "1108:3:restock",
+    "1273:2:restock",
+    "1267:8:restock",
+    "1266:7:restock",
+    "1265:9:restock",
+    "1166:1:restock",
+    "1050:7:restock",
+    "1049:3:restock"
   ],
   "history": [
     {
