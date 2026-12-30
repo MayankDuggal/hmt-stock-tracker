@@ -2115,100 +2115,7 @@
       "removed": false
     }
   },
-  "pending": [
-    {
-      "id": "1261:5:restock",
-      "type": "restock",
-      "time": "2026-12-30T15:17:39+05:30",
-      "priority": "highest",
-      "automatic": true,
-      "product": {
-        "id": "1261",
-        "name": "HMT Stellar DASL 06 P Blue(2)",
-        "url": "https://www.hmtwatches.in/product-1261-hmt-stellar-dasl-06-p-blue2",
-        "price": "11299",
-        "status": "in_stock",
-        "sku": "DASL 06",
-        "movement": "Automatic",
-        "first_seen": "2026-12-23T11:52:18+05:30",
-        "last_seen": "2026-12-30T15:17:39+05:30",
-        "last_checked": "2026-12-30T15:17:39+05:30",
-        "confirmed": "in_stock",
-        "transition": 5,
-        "missing_scans": 0,
-        "removed": false
-      }
-    },
-    {
-      "id": "1259:5:restock",
-      "type": "restock",
-      "time": "2026-12-30T15:17:39+05:30",
-      "priority": "highest",
-      "automatic": true,
-      "product": {
-        "id": "1259",
-        "name": "HMT Stellar DASL 06 Screw Blue(2)",
-        "url": "https://www.hmtwatches.in/product-1259-hmt-stellar-dasl-06-screw-blue2",
-        "price": "11299",
-        "status": "in_stock",
-        "sku": "DASL 06",
-        "movement": "Automatic",
-        "first_seen": "2026-12-23T11:32:28+05:30",
-        "last_seen": "2026-12-30T15:17:39+05:30",
-        "last_checked": "2026-12-30T15:17:39+05:30",
-        "confirmed": "in_stock",
-        "transition": 5,
-        "missing_scans": 0,
-        "removed": false
-      }
-    },
-    {
-      "id": "521:1:restock",
-      "type": "restock",
-      "time": "2026-12-30T15:17:39+05:30",
-      "priority": "highest",
-      "automatic": true,
-      "product": {
-        "id": "521",
-        "name": "HMT Stellar DASL 07 Blue",
-        "url": "https://www.hmtwatches.in/product-521-hmt-stellar-dasl-07-blue",
-        "price": "11299",
-        "status": "in_stock",
-        "sku": "DASL 07",
-        "movement": "Automatic",
-        "first_seen": "2026-12-22T22:20:38+05:30",
-        "last_seen": "2026-12-30T15:17:39+05:30",
-        "last_checked": "2026-12-30T15:17:39+05:30",
-        "confirmed": "in_stock",
-        "transition": 1,
-        "missing_scans": 0,
-        "removed": false
-      }
-    },
-    {
-      "id": "1135:10:restock",
-      "type": "restock",
-      "time": "2026-12-30T15:17:39+05:30",
-      "priority": "highest",
-      "automatic": true,
-      "product": {
-        "id": "1135",
-        "name": "HMT Stellar DASL 01 Blue",
-        "url": "https://www.hmtwatches.in/product-1135-hmt-stellar-dasl-01-blue",
-        "price": "10999",
-        "status": "in_stock",
-        "sku": "DASL 01",
-        "movement": "Automatic",
-        "first_seen": "2026-12-22T22:20:38+05:30",
-        "last_seen": "2026-12-30T15:17:39+05:30",
-        "last_checked": "2026-12-30T15:17:39+05:30",
-        "confirmed": "in_stock",
-        "transition": 10,
-        "missing_scans": 0,
-        "removed": false
-      }
-    }
-  ],
+  "pending": [],
   "sent": [
     "1259:0:new launch",
     "1258:0:new launch",
@@ -2293,7 +2200,11 @@
     "1275:1:restock",
     "1206:1:restock",
     "1277:0:new launch — available",
-    "189:0:new launch — available"
+    "189:0:new launch — available",
+    "1261:5:restock",
+    "1259:5:restock",
+    "521:1:restock",
+    "1135:10:restock"
   ],
   "history": [
     {
