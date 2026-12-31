@@ -2131,100 +2131,7 @@
       "removed": false
     }
   },
-  "pending": [
-    {
-      "id": "1167:1:restock",
-      "type": "restock",
-      "time": "2026-12-31T11:27:35+05:30",
-      "priority": "standard",
-      "automatic": false,
-      "product": {
-        "id": "1167",
-        "name": "HMT Vijay Lum Quartz Grey",
-        "url": "https://www.hmtwatches.in/product-1167-hmt-vijay-lum-quartz-grey",
-        "price": "3099",
-        "status": "in_stock",
-        "sku": "Vijay Lum Quartz",
-        "movement": "Quartz",
-        "first_seen": "2026-12-22T22:20:38+05:30",
-        "last_seen": "2026-12-31T11:27:35+05:30",
-        "last_checked": "2026-12-31T11:27:35+05:30",
-        "confirmed": "in_stock",
-        "transition": 1,
-        "missing_scans": 0,
-        "removed": false
-      }
-    },
-    {
-      "id": "1166:5:restock",
-      "type": "restock",
-      "time": "2026-12-31T11:27:35+05:30",
-      "priority": "standard",
-      "automatic": false,
-      "product": {
-        "id": "1166",
-        "name": "HMT Vijay Lum Quartz Yellow",
-        "url": "https://www.hmtwatches.in/product-1166-hmt-vijay-lum-quartz-yellow",
-        "price": "3099",
-        "status": "in_stock",
-        "sku": "Vijay Lum Quartz",
-        "movement": "Quartz",
-        "first_seen": "2026-12-22T22:20:38+05:30",
-        "last_seen": "2026-12-31T11:27:35+05:30",
-        "last_checked": "2026-12-31T11:27:35+05:30",
-        "confirmed": "in_stock",
-        "transition": 5,
-        "missing_scans": 0,
-        "removed": false
-      }
-    },
-    {
-      "id": "1050:11:restock",
-      "type": "restock",
-      "time": "2026-12-31T11:27:35+05:30",
-      "priority": "standard",
-      "automatic": false,
-      "product": {
-        "id": "1050",
-        "name": "HMT Himalaya Quartz Green IPS",
-        "url": "https://www.hmtwatches.in/product-1050-hmt-himalaya-quartz-green-ips",
-        "price": "2699",
-        "status": "in_stock",
-        "sku": "Himalaya",
-        "movement": "Quartz",
-        "first_seen": "2026-12-22T22:20:38+05:30",
-        "last_seen": "2026-12-31T11:27:35+05:30",
-        "last_checked": "2026-12-31T11:27:35+05:30",
-        "confirmed": "in_stock",
-        "transition": 11,
-        "missing_scans": 0,
-        "removed": false
-      }
-    },
-    {
-      "id": "1049:7:restock",
-      "type": "restock",
-      "time": "2026-12-31T11:27:35+05:30",
-      "priority": "standard",
-      "automatic": false,
-      "product": {
-        "id": "1049",
-        "name": "HMT Himalaya Quartz Blue IPS",
-        "url": "https://www.hmtwatches.in/product-1049-hmt-himalaya-quartz-blue-ips",
-        "price": "2699",
-        "status": "in_stock",
-        "sku": "Himalaya",
-        "movement": "Quartz",
-        "first_seen": "2026-12-22T22:20:38+05:30",
-        "last_seen": "2026-12-31T11:27:35+05:30",
-        "last_checked": "2026-12-31T11:27:35+05:30",
-        "confirmed": "in_stock",
-        "transition": 7,
-        "missing_scans": 0,
-        "removed": false
-      }
-    }
-  ],
+  "pending": [],
   "sent": [
     "1259:0:new launch",
     "1258:0:new launch",
@@ -2338,7 +2245,11 @@
     "1206:3:restock",
     "1244:7:restock",
     "1205:4:restock",
-    "1205:6:restock"
+    "1205:6:restock",
+    "1167:1:restock",
+    "1166:5:restock",
+    "1050:11:restock",
+    "1049:7:restock"
   ],
   "history": [
     {
