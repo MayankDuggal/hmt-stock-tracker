@@ -2131,31 +2131,7 @@
       "removed": false
     }
   },
-  "pending": [
-    {
-      "id": "1215:6:restock",
-      "type": "restock",
-      "time": "2026-12-31T18:42:17+05:30",
-      "priority": "highest",
-      "automatic": false,
-      "product": {
-        "id": "1215",
-        "name": "HMT Men's Gandaberunda JGGL 01 (LBS 1)",
-        "url": "https://www.hmtwatches.in/product-1215-hmt-mens-gandaberunda-jggl-01-lbs-1",
-        "price": "2599",
-        "status": "in_stock",
-        "sku": "JGGL 01GB",
-        "movement": "Quartz",
-        "first_seen": "2026-12-22T22:20:38+05:30",
-        "last_seen": "2026-12-31T18:42:17+05:30",
-        "last_checked": "2026-12-31T18:42:17+05:30",
-        "confirmed": "in_stock",
-        "transition": 6,
-        "missing_scans": 0,
-        "removed": false
-      }
-    }
-  ],
+  "pending": [],
   "sent": [
     "1259:0:new launch",
     "1258:0:new launch",
@@ -2280,7 +2256,8 @@
     "1098:3:restock",
     "1167:3:restock",
     "1178:3:restock",
-    "1277:2:restock"
+    "1277:2:restock",
+    "1215:6:restock"
   ],
   "history": [
     {
