@@ -2131,31 +2131,7 @@
       "removed": false
     }
   },
-  "pending": [
-    {
-      "id": "1108:5:restock",
-      "type": "restock",
-      "time": "2026-12-31T11:54:31+05:30",
-      "priority": "highest",
-      "automatic": false,
-      "product": {
-        "id": "1108",
-        "name": "HMT Kohinoor Quartz B1 Light Blue Sunray",
-        "url": "https://www.hmtwatches.in/product-1108-hmt-kohinoor-quartz-b1-light-blue-sunray",
-        "price": "2899",
-        "status": "in_stock",
-        "sku": "Kohinoor Quartz",
-        "movement": "Quartz",
-        "first_seen": "2026-12-22T22:20:38+05:30",
-        "last_seen": "2026-12-31T11:54:31+05:30",
-        "last_checked": "2026-12-31T11:54:31+05:30",
-        "confirmed": "in_stock",
-        "transition": 5,
-        "missing_scans": 0,
-        "removed": false
-      }
-    }
-  ],
+  "pending": [],
   "sent": [
     "1259:0:new launch",
     "1258:0:new launch",
@@ -2275,7 +2251,8 @@
     "1050:11:restock",
     "1049:7:restock",
     "1153:3:restock",
-    "1104:3:restock"
+    "1104:3:restock",
+    "1108:5:restock"
   ],
   "history": [
     {
