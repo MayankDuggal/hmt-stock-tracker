@@ -2131,31 +2131,7 @@
       "removed": false
     }
   },
-  "pending": [
-    {
-      "id": "1277:2:restock",
-      "type": "restock",
-      "time": "2026-12-31T18:27:43+05:30",
-      "priority": "standard",
-      "automatic": false,
-      "product": {
-        "id": "1277",
-        "name": "HMT INOX IXGL 11 White (Black Strap)",
-        "url": "https://www.hmtwatches.in/product-1277-hmt-inox-ixgl-11-white-black-strap",
-        "price": "2899",
-        "status": "in_stock",
-        "sku": "IXGL 11",
-        "movement": "Quartz",
-        "first_seen": "2026-12-30T15:12:35+05:30",
-        "last_seen": "2026-12-31T18:27:43+05:30",
-        "last_checked": "2026-12-31T18:27:43+05:30",
-        "confirmed": "in_stock",
-        "transition": 2,
-        "missing_scans": 0,
-        "removed": false
-      }
-    }
-  ],
+  "pending": [],
   "sent": [
     "1259:0:new launch",
     "1258:0:new launch",
@@ -2279,7 +2255,8 @@
     "1108:5:restock",
     "1098:3:restock",
     "1167:3:restock",
-    "1178:3:restock"
+    "1178:3:restock",
+    "1277:2:restock"
   ],
   "history": [
     {
