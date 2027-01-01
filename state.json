@@ -2131,31 +2131,7 @@
       "removed": false
     }
   },
-  "pending": [
-    {
-      "id": "523:6:restock",
-      "type": "restock",
-      "time": "2027-01-01T09:42:36+05:30",
-      "priority": "highest",
-      "automatic": true,
-      "product": {
-        "id": "523",
-        "name": "HMT Stellar DASL 07 Silver",
-        "url": "https://www.hmtwatches.in/product-523-hmt-stellar-dasl-07-silver",
-        "price": "11299",
-        "status": "in_stock",
-        "sku": "DASL 07",
-        "movement": "Automatic",
-        "first_seen": "2026-12-22T22:20:38+05:30",
-        "last_seen": "2027-01-01T09:42:36+05:30",
-        "last_checked": "2027-01-01T09:42:36+05:30",
-        "confirmed": "in_stock",
-        "transition": 6,
-        "missing_scans": 0,
-        "removed": false
-      }
-    }
-  ],
+  "pending": [],
   "sent": [
     "1259:0:new launch",
     "1258:0:new launch",
@@ -2281,7 +2257,8 @@
     "1167:3:restock",
     "1178:3:restock",
     "1277:2:restock",
-    "1215:6:restock"
+    "1215:6:restock",
+    "523:6:restock"
   ],
   "history": [
     {
