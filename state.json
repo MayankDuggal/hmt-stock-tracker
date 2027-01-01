@@ -2131,31 +2131,7 @@
       "removed": false
     }
   },
-  "pending": [
-    {
-      "id": "872:3:restock",
-      "type": "restock",
-      "time": "2027-01-01T10:37:23+05:30",
-      "priority": "highest",
-      "automatic": true,
-      "product": {
-        "id": "872",
-        "name": "HMT NASS 11 Blue",
-        "url": "https://www.hmtwatches.in/product-872-hmt-nass-11-blue",
-        "price": "9099",
-        "status": "in_stock",
-        "sku": "NASS 11",
-        "movement": "Automatic",
-        "first_seen": "2026-12-22T22:20:38+05:30",
-        "last_seen": "2027-01-01T10:37:23+05:30",
-        "last_checked": "2027-01-01T10:37:23+05:30",
-        "confirmed": "in_stock",
-        "transition": 3,
-        "missing_scans": 0,
-        "removed": false
-      }
-    }
-  ],
+  "pending": [],
   "sent": [
     "1259:0:new launch",
     "1258:0:new launch",
@@ -2282,7 +2258,8 @@
     "1178:3:restock",
     "1277:2:restock",
     "1215:6:restock",
-    "523:6:restock"
+    "523:6:restock",
+    "872:3:restock"
   ],
   "history": [
     {
